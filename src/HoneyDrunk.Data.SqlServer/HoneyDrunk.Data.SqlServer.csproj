@@ -32,6 +32,7 @@
     <PackageReference Include="HoneyDrunk.Vault" Version="0.8.2" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="11.0.1" />
     <!-- Keep the SqlClient driver and its Entra ID extension on the same release. -->
+    <PackageReference Include="Microsoft.Bcl.Cryptography" Version="10.0.16" />
     <PackageReference Include="Microsoft.Data.SqlClient" Version="8.0.0" />
     <PackageReference Include="Microsoft.Data.SqlClient.Extensions.Azure" Version="8.0.0" />
     <!-- Keep the PKCS implementation aligned with the target runtime. -->
