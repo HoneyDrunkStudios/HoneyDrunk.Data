@@ -2,7 +2,7 @@
 
 ## .NET 11 upgrade
 
-The repository targets .NET 11 and selects SDK 11.0.100 through `global.json` (stable patch roll-forward). Install a matching SDK before restoring, building or testing. Runtime consumer applications must target .NET 11 or newer when adopting packages built from this source. Pure abstractions packages retain .NET 10 and add .NET 11 targets where present. Existing published HoneyDrunk dependency versions remain unchanged until their coordinated release.
+The repository targets .NET 11 and selects SDK 11.0.101 through `global.json` (stable patch roll-forward). Install a matching SDK before restoring, building or testing. Runtime consumer applications must target .NET 11 or newer when adopting packages built from this source. Pure abstractions packages retain .NET 10 and add .NET 11 targets where present. Existing published HoneyDrunk dependency versions remain unchanged until their coordinated release.
 
 Framework-aligned packages use 11.0.0; independently versioned Azure, identity, resilience and analyzer packages keep their existing versions. Public contracts and serialization settings are unchanged. The runtime and ASP.NET Core improvements apply without opting into experimental APIs or changing the test runner.
 
